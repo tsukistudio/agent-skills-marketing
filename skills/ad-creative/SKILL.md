@@ -476,3 +476,8 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 
 - **collateral-design**: For laying out static ads in the brand's visual system
 - **art-direction**: For on-brand imagery to use in ad visuals
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `ad-creative-testing` → `references/merged-ad-creative-testing.md`

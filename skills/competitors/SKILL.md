@@ -288,3 +288,8 @@ Claims checked per asset, status counts (current / changed / unverifiable / over
 
 ## Pembeda dari skill mirip (2026-12-31)
 Pembeda: skill ini halaman perbandingan/alternatif (X vs Y). Riset profil kompetitor ada di `competitor-profiling`; membedah cara kompetitor tumbuh ada di `reverse-engineer-marketing`.
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `competitor-profiling` → `references/merged-competitor-profiling.md`
